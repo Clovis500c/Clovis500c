@@ -27,8 +27,8 @@
 <path class="cs-spark" style="animation-delay:1.85s" d="M455.2 107.7Q455.2 112.7 460.2 112.7Q455.2 112.7 455.2 117.7Q455.2 112.7 450.2 112.7Q455.2 112.7 455.2 107.7Z" fill="#ffffff"/>
 <rect x="16.5" y="64.5" width="487" height="57" rx="9.5" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
 </g>
-<text x="32" y="103" font-size="26" font-weight="800" fill="#000000" fill-opacity="0.3">$11,597</text>
-<text x="32" y="102" font-size="26" font-weight="800" fill="#ffffff">$11,597</text>
+<text x="32" y="103" font-size="26" font-weight="800" fill="#000000" fill-opacity="0.3">$11,626</text>
+<text x="32" y="102" font-size="26" font-weight="800" fill="#ffffff">$11,626</text>
 <text x="146.2" y="90" font-size="12" font-weight="600" fill="#ffffff">worth of usage · last 5 months</text>
 <text x="146.2" y="106" font-size="11" fill="#ffffff" fill-opacity="0.8">at API prices, not the amount paid</text>
 <rect x="399.1" y="81" width="90.9" height="24" rx="12" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.3"/>
@@ -39,7 +39,7 @@
 <text x="25" y="175" font-size="15" font-weight="600" fill="#e8e6e0">393</text>
 <rect x="139.5" y="138" width="117.5" height="46" rx="6" fill="#30302e"/>
 <text x="148.5" y="156" font-size="11" fill="#8e8d88">Messages</text>
-<text x="148.5" y="175" font-size="15" font-weight="600" fill="#e8e6e0">394,765</text>
+<text x="148.5" y="175" font-size="15" font-weight="600" fill="#e8e6e0">395,849</text>
 <rect x="263" y="138" width="117.5" height="46" rx="6" fill="#30302e"/>
 <text x="272" y="156" font-size="11" fill="#8e8d88">Active days</text>
 <text x="272" y="175" font-size="15" font-weight="600" fill="#e8e6e0">115</text>
@@ -48,10 +48,10 @@
 <text x="395.5" y="175" font-size="15" font-weight="600" fill="#e8e6e0">23 days</text>
 <rect x="16" y="190" width="117.5" height="46" rx="6" fill="#30302e"/>
 <text x="25" y="208" font-size="11" fill="#8e8d88">Tokens generated</text>
-<text x="25" y="227" font-size="15" font-weight="600" fill="#e8e6e0">332.9M</text>
+<text x="25" y="227" font-size="15" font-weight="600" fill="#e8e6e0">333.5M</text>
 <rect x="139.5" y="190" width="117.5" height="46" rx="6" fill="#30302e"/>
 <text x="148.5" y="208" font-size="11" fill="#8e8d88">Tool calls</text>
-<text x="148.5" y="227" font-size="15" font-weight="600" fill="#e8e6e0">113,629</text>
+<text x="148.5" y="227" font-size="15" font-weight="600" fill="#e8e6e0">114,034</text>
 <rect x="263" y="190" width="117.5" height="46" rx="6" fill="#30302e"/>
 <text x="272" y="208" font-size="11" fill="#8e8d88">Peak hour</text>
 <text x="272" y="227" font-size="15" font-weight="600" fill="#e8e6e0">6 PM</text>
@@ -254,26 +254,26 @@
 <text x="408.1" y="410.2" font-size="11" text-anchor="end" fill="#8e8d88">Less</text>
 <rect x="16" y="427.2" width="488" height="1" fill="#3a3a37"/>
 <text x="16" y="447.2" font-size="12" font-weight="600" fill="#e8e6e0">Tokens</text>
-<text x="504" y="447.2" font-size="11" text-anchor="end" fill="#8e8d88">81.7B processed in total</text>
+<text x="504" y="447.2" font-size="11" text-anchor="end" fill="#8e8d88">81.9B processed in total</text>
 <clipPath id="bar459.1923076923077"><rect x="16" y="459.1923076923077" width="488" height="8" rx="4"/></clipPath><g clip-path="url(#bar459.1923076923077)">
 <rect x="16" y="459.2" width="3" height="8" fill="#d97757"/>
 <rect x="19" y="459.2" width="8.9" height="8" fill="#6f9ef0"/>
 <rect x="27.9" y="459.2" width="476.1" height="8" fill="#57574f"/>
 </g>
 <circle cx="20" cy="479.1923076923077" r="4" fill="#d97757"/>
-<text x="28" y="483.1923076923077" font-size="11" fill="#8e8d88">Written by Claude <tspan font-weight="600" fill="#e8e6e0">332.9M</tspan></text>
+<text x="28" y="483.1923076923077" font-size="11" fill="#8e8d88">Written by Claude <tspan font-weight="600" fill="#e8e6e0">333.5M</tspan></text>
 <circle cx="182.7" cy="479.1923076923077" r="4" fill="#6f9ef0"/>
 <text x="190.7" y="483.1923076923077" font-size="11" fill="#8e8d88">Added to context <tspan font-weight="600" fill="#e8e6e0">1.5B</tspan></text>
 <circle cx="345.3" cy="479.1923076923077" r="4" fill="#57574f"/>
-<text x="353.3" y="483.1923076923077" font-size="11" fill="#8e8d88">Re-read from cache <tspan font-weight="600" fill="#e8e6e0">79.9B</tspan></text>
+<text x="353.3" y="483.1923076923077" font-size="11" fill="#8e8d88">Re-read from cache <tspan font-weight="600" fill="#e8e6e0">80.1B</tspan></text>
 <rect x="16" y="499.2" width="488" height="1" fill="#3a3a37"/>
 <text x="16" y="519.2" font-size="12" font-weight="600" fill="#e8e6e0">Models</text>
 <text x="504" y="519.2" font-size="11" text-anchor="end" fill="#8e8d88">share of generated tokens</text>
 <clipPath id="bar531.1923076923076"><rect x="16" y="531.1923076923076" width="488" height="8" rx="4"/></clipPath><g clip-path="url(#bar531.1923076923076)">
-<rect x="16" y="531.2" width="250.9" height="8" fill="#d97757"/>
-<rect x="266.9" y="531.2" width="113.7" height="8" fill="#6f9ef0"/>
-<rect x="380.6" y="531.2" width="79.9" height="8" fill="#b7b4aa"/>
-<rect x="460.5" y="531.2" width="43.5" height="8" fill="#6b6a64"/>
+<rect x="16" y="531.2" width="250.6" height="8" fill="#d97757"/>
+<rect x="266.6" y="531.2" width="113.5" height="8" fill="#6f9ef0"/>
+<rect x="380.1" y="531.2" width="80" height="8" fill="#b7b4aa"/>
+<rect x="460.1" y="531.2" width="43.9" height="8" fill="#6b6a64"/>
 </g>
 <circle cx="20" cy="551.1923076923076" r="4" fill="#d97757"/>
 <text x="28" y="555.1923076923076" font-size="11" fill="#8e8d88">Opus 5.5 <tspan font-weight="600" fill="#e8e6e0">51%</tspan></text>
@@ -282,41 +282,41 @@
 <circle cx="264" cy="551.1923076923076" r="4" fill="#b7b4aa"/>
 <text x="272" y="555.1923076923076" font-size="11" fill="#8e8d88">Sonnet 5.5 <tspan font-weight="600" fill="#e8e6e0">16%</tspan></text>
 <circle cx="386" cy="551.1923076923076" r="4" fill="#6b6a64"/>
-<text x="394" y="555.1923076923076" font-size="11" fill="#8e8d88">Other <tspan font-weight="600" fill="#e8e6e0">8.9%</tspan></text>
+<text x="394" y="555.1923076923076" font-size="11" fill="#8e8d88">Other <tspan font-weight="600" fill="#e8e6e0">9%</tspan></text>
 <rect x="16" y="571.2" width="488" height="1" fill="#3a3a37"/>
 <text x="16" y="591.2" font-size="12" font-weight="600" fill="#e8e6e0">Top repositories</text>
 <text x="504" y="591.2" font-size="11" text-anchor="end" fill="#8e8d88">share of tokens processed</text>
-<text x="16" y="611.2" font-size="11" fill="#e8e6e0">roblox_dev</text>
+<text x="16" y="611.2" font-size="11" fill="#e8e6e0">legato</text>
 <path d="M166 603.1923076923076h242a4 4 0 0 1 0 8h-242z" fill="#d97757"/>
-<text x="504" y="611.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">26.4B</tspan> · 32%</text>
-<text x="16" y="631.2" font-size="11" fill="#e8e6e0">music-app</text>
-<path d="M166 623.1923076923076h98.1a4 4 0 0 1 0 8h-98.1z" fill="#d97757"/>
-<text x="504" y="631.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">11B</tspan> · 13%</text>
-<text x="16" y="651.2" font-size="11" fill="#e8e6e0">legato</text>
-<path d="M166 643.1923076923076h19.6a4 4 0 0 1 0 8h-19.6z" fill="#d97757"/>
-<text x="504" y="651.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">2.5B</tspan> · 3.1%</text>
-<text x="16" y="671.2" font-size="11" fill="#e8e6e0">sleepSchuledApp</text>
-<path d="M166 663.1923076923076h5.1a4 4 0 0 1 0 8h-5.1z" fill="#d97757"/>
-<text x="504" y="671.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">980.7M</tspan> · 1.2%</text>
-<text x="16" y="691.2" font-size="11" fill="#e8e6e0">dailySchedule</text>
-<path d="M166 683.1923076923076h2.6a4 4 0 0 1 0 8h-2.6z" fill="#d97757"/>
-<text x="504" y="691.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">713.9M</tspan> · 0.9%</text>
+<text x="504" y="611.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">2.6B</tspan> · 3.1%</text>
+<text x="16" y="631.2" font-size="11" fill="#e8e6e0">claude-stats</text>
+<path d="M166 623.1923076923076h4.7a4 4 0 0 1 0 8h-4.7z" fill="#d97757"/>
+<text x="504" y="631.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">90M</tspan> · 0.1%</text>
+<text x="16" y="651.2" font-size="11" fill="#e8e6e0">fb</text>
+<path d="M166 643.1923076923076h0.5a4 4 0 0 1 0 8h-0.5z" fill="#d97757"/>
+<text x="504" y="651.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">47.2M</tspan> · &#60;0.1%</text>
+<text x="16" y="671.2" font-size="11" fill="#e8e6e0">Chronos</text>
+<path d="M166 663.1923076923076h0a4 4 0 0 1 0 8h0z" fill="#d97757"/>
+<text x="504" y="671.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">29.3M</tspan> · &#60;0.1%</text>
+<text x="16" y="691.2" font-size="11" fill="#e8e6e0">AudioVisualizer</text>
+<path d="M166 683.1923076923076h0a4 4 0 0 1 0 8h0z" fill="#d97757"/>
+<text x="504" y="691.1923076923076" font-size="11" text-anchor="end" fill="#8e8d88"><tspan font-weight="600" fill="#e8e6e0">27.3M</tspan> · &#60;0.1%</text>
 <rect x="16" y="707.2" width="488" height="1" fill="#3a3a37"/>
 <text x="16" y="727.2" font-size="12" font-weight="600" fill="#e8e6e0">Top tools</text>
-<text x="504" y="727.2" font-size="11" text-anchor="end" fill="#8e8d88">113,629 tool calls</text>
+<text x="504" y="727.2" font-size="11" text-anchor="end" fill="#8e8d88">114,034 tool calls</text>
 <rect x="16" y="739.2" width="75.5" height="22" rx="11" fill="#30302e"/>
 <text x="26" y="754.2" font-size="11" fill="#e8e6e0">Bash</text>
-<text x="81.5" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">34.8k</text>
+<text x="81.5" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">34.9k</text>
 <rect x="97.5" y="739.2" width="121.2" height="22" rx="11" fill="#30302e"/>
 <text x="107.5" y="754.2" font-size="11" fill="#e8e6e0">execute_luau</text>
-<text x="208.7" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">13.5k</text>
+<text x="208.7" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">13.6k</text>
 <rect x="224.7" y="739.2" width="104.1" height="22" rx="11" fill="#30302e"/>
 <text x="234.7" y="754.2" font-size="11" fill="#e8e6e0">multi_edit</text>
 <text x="318.8" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">6.7k</text>
-<rect x="334.8" y="739.2" width="69.8" height="22" rx="11" fill="#30302e"/>
+<rect x="334.8" y="739.2" width="58.3" height="22" rx="11" fill="#30302e"/>
 <text x="344.8" y="754.2" font-size="11" fill="#e8e6e0">Read</text>
-<text x="394.6" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">5.9k</text>
-<rect x="410.6" y="739.2" width="69.8" height="22" rx="11" fill="#30302e"/>
-<text x="420.6" y="754.2" font-size="11" fill="#e8e6e0">Edit</text>
-<text x="470.3" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">5.3k</text>
+<text x="383.1" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">6k</text>
+<rect x="399.1" y="739.2" width="69.8" height="22" rx="11" fill="#30302e"/>
+<text x="409.1" y="754.2" font-size="11" fill="#e8e6e0">Edit</text>
+<text x="458.9" y="754.2" font-size="11" font-weight="600" text-anchor="end" fill="#8e8d88">5.3k</text>
 </svg>
